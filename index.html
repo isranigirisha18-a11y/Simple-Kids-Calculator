@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Kids Calculator 2000!</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <div class="sparkle sparkle-one">✦</div>
+    <div class="sparkle sparkle-two">✧</div>
+
+    <header class="heading">
+      <div class="mascot" aria-hidden="true">🤖</div>
+      <p class="eyebrow">WELCOME, MATH EXPLORER!</p>
+      <h1>Super Kids<br><span>Calculator 2000!</span></h1>
+      <p class="subtitle">Let's make some math magic! ✨</p>
+    </header>
+
+    <section class="calculator-card" aria-label="Calculator">
+      <label class="field-label" for="firstNumber">🔢 First number</label>
+      <input id="firstNumber" type="number" step="any" placeholder="Type a number..." inputmode="decimal">
+
+      <p class="field-label operation-label">🎨 Choose your math magic</p>
+      <div class="operator-grid" role="group" aria-label="Choose an operation">
+        <button class="operator selected" type="button" data-operator="+" aria-pressed="true">＋<small>Add</small></button>
+        <button class="operator" type="button" data-operator="-" aria-pressed="false">−<small>Subtract</small></button>
+        <button class="operator" type="button" data-operator="*" aria-pressed="false">×<small>Multiply</small></button>
+        <button class="operator" type="button" data-operator="/" aria-pressed="false">÷<small>Divide</small></button>
+        <button class="operator power" type="button" data-operator="^" aria-pressed="false">xʸ<small>Power</small></button>
+      </div>
+
+      <label class="field-label" for="secondNumber">🔢 Second number</label>
+      <input id="secondNumber" type="number" step="any" placeholder="Type another number..." inputmode="decimal">
+
+      <button id="calculateButton" class="calculate-button" type="button">
+        <span>LET'S CALCULATE!</span> 🚀
+      </button>
+
+      <div id="resultBox" class="result-box" aria-live="polite">
+        <p class="result-caption">YOUR ANSWER WILL APPEAR HERE</p>
+        <p id="result" class="result">🌟 Ready?</p>
+      </div>
+
+      <button id="clearButton" class="clear-button" type="button">↻ Start again</button>
+    </section>
+
+    <footer>⭐ Every math problem is an adventure! ⭐</footer>
+  </main>
+</body>
+</html>
